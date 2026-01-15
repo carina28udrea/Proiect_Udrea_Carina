@@ -1,0 +1,26 @@
+﻿@model IEnumerable<Proiect_Udrea_Carina.Proprietate>
+
+<h1>Lista Proprietati</h1>
+<p><a asp-action="Create">Adaugă Proprietate Nouă</a></p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Adresă</th>
+            <th>Preț</th>
+            <th>Camere</th>
+            <th>Proprietar</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Adresa</td>
+                <td>@item.Pret</td>
+                <td>@item.Camere</td>
+                <td>@item.Proprietar?.Nume</td>
+            </tr>
+        }
+    </tbody>
+</table>

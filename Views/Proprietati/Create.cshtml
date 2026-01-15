@@ -1,0 +1,35 @@
+﻿@model Proiect_Udrea_Carina.Proprietate
+
+@{
+    ViewData["Title"] = "Adaugă Proprietate";
+}
+
+<h1>Adaugă Proprietate Nouă</h1>
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div class="form-group mb-3">
+                <label class="control-label">Adresă</label>
+                <input asp-for="Adresa" class="form-control" />
+            </div>
+            <div class="form-group mb-3">
+                <label class="control-label">Preț (€)</label>
+                <input asp-for="Pret" class="form-control" type="number" step="0.01" />
+            </div>
+            <div class="form-group mb-3">
+                <label class="control-label">Număr Camere</label>
+                <input asp-for="Camere" class="form-control" type="number" />
+            </div>
+            <div class="form-group mb-3">
+                <label class="control-label">ID Proprietar (Ex: 1, 2, 3)</label>
+                <input asp-for="ProprietarId" class="form-control" type="number" />
+                <small class="text-muted">Introdu ID-ul numeric al unui proprietar existent.</small>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Salvează" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Înapoi la listă</a>
+            </div>
+        </form>
+    </div>
+</div>
